@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_utc": "2026-11-28T22:04:49.175278+00:00",
+  "updated_utc": "2026-11-29T22:05:19.435221+00:00",
   "input_image": "inputs/test.jpg",
   "predictions_found": 1,
   "note": "roboflow_summary.json saved (small). annotated.jpg saved if present. detections.geojson empty until georeferencing is added."
